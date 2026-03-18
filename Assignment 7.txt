@@ -1,0 +1,71 @@
+Assignment 7
+
+Que 1: Learn the different between unordered(<ul>) and ordered(<ol>) lists. create shopping list and steps list ?
+
+ANS : A list is used to group items together om a webpage.
+      * Unordered list <ul>
+      * ordered list <Ol>
+Unordered list : * show items with bullet points(.). 
+                 * order does not matter.
+                 * Example : shopping list, hobbies.
+ordered list : * show items with numbers(1, 2, 3...).
+               * order does matter.
+               * Example : steps or instruction.
+use <ul> = When order is not important.
+use <Ol> = When order is important.
+
+Feature               <ul>               <Ol>
+Meaning           Unordered list      Ordered list
+symbols           Bullets(.)          Numbers(1,2,3)
+order needed?     No need             Yes need
+Example           Shopping list       Step-by-Step guide
+
+
+Que 2: Practice using<li> inside<ul> and <Ol>. create nested list(list inside another list) ?
+
+ANS : <li> =* It means List item.
+            * It is used inside<ul> or <ol> only.
+            * Each <li> = One item in the list.
+Unordered list = Each <li> becomes a bullet point.
+ordered list = Each <li> becomes a numbered step.
+
+Nested list : * Nested list is list inside another list.
+              * You place a new <ul> or <ol> inside an <li>.
+              * Used for sub-item or sub-steps.
+Important Rule : * <li> must be inside <ul> or <ol>.
+                 * Nested list must be inside a <li>.
+                 * Don't put <ul> or <ol> directly outside without <li>.
+
+
+Que 3: Learn the structure of tables. create a simple table with rows and columns ?
+
+ANS : A table is used to display data in rows and columns.
+Basic structure of table : A table is made using these tags : * <table> - Create the table
+                                                              * <tr> -Table row
+                                                              * <th> -Table Header(bold title cells)
+                                                              * <td> -Table Data(normal cells)
+<table> = start the table
+<tr> = create a row 
+<th> = used for heading (bold by default)
+<td> = used for normal data
+Number of <td> in each row = Number of columns.
+Use <th> only for heading (first row usually).
+
+
+Que 4: Add header to tables using <th>. compare difference between <td> and <th> ?
+
+ANS : <th> = * Table Header.
+             * It is used to give titles/heading to columns or row.
+             * Text inside <th> is= * Bold
+                                    * Centered(by default).
+
+Difference between <th> and <td>
+
+Feature               <th> (Header)                     <td>(Data)
+Meaning               Table heading                     Table data
+Purpose               Titles/labels                     Actual content
+Default style         Bold + center                     Normal text
+Usage                 First row/columns usually         All other cells.
+
+
+
